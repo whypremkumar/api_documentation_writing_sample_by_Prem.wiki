@@ -16,6 +16,7 @@ Authentication - Bearer Token: pk_test_51P94yuSIrXqJVl9PK1iBos8oszju7ddKkFz0vURv
 
 ## Requests and Responses of the Stripe API
 What are the requests you can use?
+
 What are the responses you can expect?
 
 ## Functionality
@@ -23,3 +24,8 @@ As a developer, using the Stripe API. You can...
 Check Balance
 Create Charges
 Work with Customers
+
+### Balance
+`GET`: You can perform only GET operation with this request.
+Endpoint for this operation:
+`{{baseUrl}}/v1/balance`
