@@ -26,6 +26,8 @@ Create Charges
 Work with Customers
 
 ### Balance
-`GET`: You can perform only GET operation with this request.
+`GET`
+You can perform only GET operation with this request.
 Endpoint for this operation:
+
 `{{baseUrl}}/v1/balance`
